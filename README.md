@@ -1,20 +1,43 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+Saylani IT Course Registration (Web + Chatbot)
 
-# Run and deploy your AI Studio app
+Overview
 
-This contains everything you need to run your app locally.
+This is a web application for Saylani IT course registration. Users can interact with an integrated chatbot to select their desired course. After providing their details via the chatbot, they receive a digital registration card directly in their email.
 
-View your app in AI Studio: https://ai.studio/apps/drive/13vE0HuYD2UCjoNlwDeNTWVTMECe-nzWs
+The project is built using Dialogflow for the chatbot functionality and is completely text-based for simplicity and ease of use.
 
-## Run Locally
+Features
 
-**Prerequisites:**  Node.js
+Chatbot-driven registration – Users can register by simply chatting with the bot.
 
+Course selection via chatbot – Chatbot guides users to choose the right course.
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Digital registration card – After completing registration, a card is sent to the user’s email.
+
+User-friendly interface – Simple and interactive design for easy navigation.
+
+Technology Stack
+
+Chatbot Platform: Dialogflow
+
+Frontend: Simple web interface (text-based, interactive)
+
+Email Service: Used for sending digital registration cards
+
+How It Works
+
+Open the web app.
+
+Interact with the chatbot to select a course.
+
+Provide your personal details through the chatbot conversation.
+
+Receive a digital registration card via email.
+
+Future Improvements
+
+Support for multiple languages in the chatbot.
+
+Enhanced chatbot responses for better guidance.
+
+Customizable digital card design.
